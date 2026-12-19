@@ -3,6 +3,7 @@ const VALID_GIT = [
     ':whale:',
     ':tada:',
     ':pencil:',
+    ':memo:',
     ':rocket:',
     ':boom:',
     ':hammer:',
