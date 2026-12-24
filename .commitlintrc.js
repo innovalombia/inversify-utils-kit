@@ -23,6 +23,7 @@ const VALID_GIT = [
     ':heavy_minus_sign:',
     ':wrench:',
     ':globe_with_meridians:',
+    ':twisted_rightwards_arrows:',
     ':pencil2:',
     ':rewind:',
     ':package:',
