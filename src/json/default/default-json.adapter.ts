@@ -2,7 +2,7 @@ import 'reflect-metadata';
 
 import { injectable } from 'inversify';
 
-import { JSONOutputModel, JsonAdapter } from '../JsonAdapter';
+import { JSONOutputModel, JsonAdapter } from '../json.adapter';
 
 @injectable()
 export class DefaultJsonAdapter implements JsonAdapter {

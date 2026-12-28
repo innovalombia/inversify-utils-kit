@@ -1,2 +1,2 @@
-export * from './MoneyFormatterAdapter';
-export * from './numeral/NumeralMoneyFormatterAdapter';
+export * from './money-formatter.adapter';
+export * from './numeral/numeral-money-formatter.adapter';

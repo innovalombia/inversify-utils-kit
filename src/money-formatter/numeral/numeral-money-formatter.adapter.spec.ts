@@ -1,6 +1,6 @@
 import 'reflect-metadata';
 
-import { NumeralMoneyFormatterAdapter } from './NumeralMoneyFormatterAdapter';
+import { NumeralMoneyFormatterAdapter } from './numeral-money-formatter.adapter';
 
 describe('NumeralMoneyFormatterAdapter Test Suite', () => {
     let adapter: NumeralMoneyFormatterAdapter;

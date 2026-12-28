@@ -8,7 +8,7 @@ import {
     StringCases,
     StringUtilsAdapter,
     TextToArrayStringResult
-} from '../StringUtilsAdapter';
+} from '../string-utils.adapter';
 
 @injectable()
 export class DefaultStringUtilsAdapter implements StringUtilsAdapter {

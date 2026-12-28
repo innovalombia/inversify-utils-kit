@@ -1,7 +1,7 @@
 import 'reflect-metadata';
 
-import { CSVAdapter } from '../CSVAdapter';
-import { DefaultCSVAdapter } from './DefaultCSVAdapter';
+import { CSVAdapter } from '../csv.adapter';
+import { DefaultCSVAdapter } from './default-csv.adapter';
 
 const pipeInput = `"lastName"|"firstName"|"phone"
 "Suárez"|"Fernanda"|"3143720346"

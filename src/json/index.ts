@@ -1,2 +1,2 @@
-export * from './JsonAdapter';
-export * from './default/DefaultJsonAdapter';
+export * from './json.adapter';
+export * from './default/default-json.adapter';

@@ -1,2 +1,2 @@
-export * from './CSVAdapter';
-export * from './default/DefaultCSVAdapter';
+export * from './csv.adapter';
+export * from './default/default-csv.adapter';

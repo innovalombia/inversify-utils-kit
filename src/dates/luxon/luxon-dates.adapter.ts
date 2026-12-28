@@ -9,7 +9,7 @@ import {
     InvalidDateError,
     LANG_DATES_ADAPTER_CONST_TYPE,
     TIMEZONE_DATES_ADAPTER_CONST_TYPE
-} from '../DatesAdapter';
+} from '../dates.adapter';
 
 const SETTINGS = {
     DEFAULT_DATE_FORMAT: 'yyyy-MM-dd HH:mm'

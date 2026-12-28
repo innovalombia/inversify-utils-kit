@@ -1,2 +1,2 @@
-export * from './StringUtilsAdapter';
-export * from './default/DefaultStringUtilsAdapter';
+export * from './string-utils.adapter';
+export * from './default/default-string-utils.adapter';

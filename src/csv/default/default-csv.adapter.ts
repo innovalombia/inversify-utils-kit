@@ -9,7 +9,7 @@ import {
     CSVUpdateResult,
     ValidationError,
     WithRowNumber
-} from '../CSVAdapter';
+} from '../csv.adapter';
 
 export class DefaultCSVAdapter implements CSVAdapter {
     /**

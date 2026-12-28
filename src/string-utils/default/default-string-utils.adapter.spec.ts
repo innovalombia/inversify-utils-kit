@@ -4,8 +4,8 @@ import {
     CannotBeDeterminedStringCase,
     StringCases,
     StringUtilsAdapter
-} from '../StringUtilsAdapter';
-import { DefaultStringUtilsAdapter } from './DefaultStringUtilsAdapter';
+} from '../string-utils.adapter';
+import { DefaultStringUtilsAdapter } from './default-string-utils.adapter';
 
 describe('DefaultStringUtilsAdapter Test Suite', () => {
     let adapter: StringUtilsAdapter;

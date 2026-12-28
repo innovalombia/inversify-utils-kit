@@ -2,7 +2,7 @@ import 'reflect-metadata';
 
 import { Settings } from 'luxon';
 
-import { LuxonDatesAdapter } from './LuxonDatesAdapter';
+import { LuxonDatesAdapter } from './luxon-dates.adapter';
 
 describe('LuxonDatesAdapter Test Suite', () => {
     let adapter: LuxonDatesAdapter;

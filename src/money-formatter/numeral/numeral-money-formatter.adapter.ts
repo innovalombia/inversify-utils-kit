@@ -3,7 +3,7 @@ import 'reflect-metadata';
 import { injectable } from 'inversify';
 import numeral from 'numeral';
 
-import { MoneyFormatterAdapter } from '../MoneyFormatterAdapter';
+import { MoneyFormatterAdapter } from '../money-formatter.adapter';
 
 @injectable()
 export class NumeralMoneyFormatterAdapter implements MoneyFormatterAdapter {
